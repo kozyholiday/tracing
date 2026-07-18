@@ -1,7 +1,7 @@
 import { NodeSDK } from '@opentelemetry/sdk-node';
 import { OTLPTraceExporter as OTLPHttpTraceExporter } from '@opentelemetry/exporter-trace-otlp-http';
 import { OTLPTraceExporter as OTLPGrpcTraceExporter } from '@opentelemetry/exporter-trace-otlp-grpc';
-import { defaultResource, resourceFromAttributes } from '@opentelemetry/resources';
+import { Resource } from '@opentelemetry/resources';
 import { getNodeAutoInstrumentations } from '@opentelemetry/auto-instrumentations-node';
 import { diag, DiagConsoleLogger, DiagLogLevel } from '@opentelemetry/api';
 
@@ -284,7 +284,7 @@ export function initTracing(config: TracingConfig = {}): void {
   }
 
   // Create resource
-  const resource = defaultResource().merge(resourceFromAttributes(resourceAttributes));
+  const resource = Resource.default().merge(new Resource(resourceAttributes));
 
   // Configure auto-instrumentation
   const instrumentationConfig = config.instrumentationConfig ?? {};
