@@ -5,7 +5,7 @@ Get up and running with `@kozy/tracing` in 5 minutes.
 ## 1. Install
 
 ```bash
-npm install @kozy/tracing
+npm install github:kozyholiday/tracing
 ```
 
 ## 2. Initialize (in your main entry point)
@@ -212,7 +212,7 @@ try {
 
 ```bash
 # Make sure package is installed
-npm install @kozy/tracing
+npm install github:kozyholiday/tracing
 
 # Check package.json has correct version
 cat package.json | grep @kozy/tracing

@@ -16,7 +16,7 @@ Reusable OpenTelemetry tracing package for KozyHoliday microservices with Datado
 ## Installation
 
 ```bash
-npm install @kozy/tracing
+npm install github:kozyholiday/tracing
 ```
 
 ### Peer Dependencies
